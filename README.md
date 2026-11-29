@@ -27,6 +27,7 @@ F-Droid是由歐洲非營利組織運營的應用程式商店。跟Google Play�
 
 |名稱|簡介|
 |---|---|
+|[Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next)|完全開源（Apache-2.0）極速省 Token 原生 Rust + Kotlin Android 手機 AI 智慧體，支援背景虛擬螢幕、離線語音、BYOK 與本地 Ollama（支援 Android 10–16，歡迎復刻與二次開發）。|
 |[Neo Store](https://f-droid.org/zh_Hant/packages/com.machiav3lli.fdroid/)|內建許多第三方套件庫的F-Droid客戶端。|
 |[Droid-ify](https://f-droid.org/zh_Hant/packages/com.looker.droidify/)|列表式的第三方F-Droid客戶端，支援Shizuku安裝。|
 |[G-Droid](https://f-droid.org/en/packages/org.gdroid.gdroid/)|含有使用者評分功能的第三方F-Droid客戶端。|
