@@ -204,6 +204,7 @@ Android手機的瀏覽器陣營，大致可以分為Chromium系(Blink)與Firefox
 |[ScreenStream](https://f-droid.org/zh_Hant/packages/info.dvkr.screenstream/)|透過Wifi串流手機畫面，並用瀏覽器檢視。|
 |[VDO Ninja](https://github.com/steveseguin/vdo.ninja)|讓手機鏡頭與麥克風變成電腦的Webcam，並投影到網頁串流。|
 |[Bluetooth Remote](https://f-droid.org/packages/com.atharok.btremote/)|讓手機變成Android TV的藍芽遙控器。|
+|[Fana Cumik](https://github.com/MasFana/FanaCumik-App)|以Kotlin Multiplatform開發的開源漫畫與條漫閱讀器，支援分頁與長條捲動模式、離線下載章節，並能記錄閱讀進度。|
 
 
 ## 社群媒體
