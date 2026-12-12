@@ -419,3 +419,4 @@ Android手機的瀏覽器陣營，大致可以分為Chromium系(Blink)與Firefox
 |[xOPS: Cross-Platform CPU Benchmark](https://github.com/maxim-saplin/xOPS-App)|測試CPU運算速度的跑分軟體，支援壓力測試。|
 |[SD Maid 2/SE](https://github.com/d4rken-org/sdmaid-se)|系統垃圾清理軟體，尋找重複檔案。|
 |[Shizuku](https://github.com/RikkaApps/Shizuku)|免電腦免Root，讓APP使用ADB Shell指令。|
+|[yoio](https://github.com/bitchballout/yoio-bot)|巴西葡萄牙語聊天機器人，規則式、無 AI（非 LLM），原生 Java Android。會搜尋公開來源回答問題（需連網），登入為選用，APK 在 GitHub Releases，MIT 授權。|
