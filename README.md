@@ -221,6 +221,7 @@ Android手機的瀏覽器陣營，大致可以分為Chromium系(Blink)與Firefox
 |[PipePipe](https://f-droid.org/zh_Hant/packages/InfinityLoop1309.NewPipeEnhanced/)|NewPipe的分支版，免登入觀看Bilibili/Niconico/Youtube影片。|
 |[Seal](https://github.com/JunkFood02/Seal)|採用yt-dlp技術的YouTube影片下載器。|
 |[OuterTune](https://f-droid.org/en/packages/com.dd3boh.outertune/)|無廣告聆聽Youtube Music，支援播放歌詞、Android Auto。InnerTune精神的繼承者。|
+|[Mooziac](https://github.com/shirkeharsh/mooziac)|原生 Jetpack Compose 打造、無廣告且零遙測的 YouTube Music 與 4K YouTube 播放器，支援同步歌詞與 Listen Along。|
 |[Vitune](https://github.com/25huizengek1/ViTune)|無廣告聆聽Youtube Music，界面十分精簡，支援Android Auto。取代已經停止開發的ViMusic。|
 |[Thorium a PeerTube client](https://f-droid.org/zh_Hant/packages/net.schueller.peertube/)|觀看PeerTube的客戶端，需要手動加入站點。|
 |[LibreTube](https://f-droid.org/zh_Hant/packages/com.github.libretube/)|觀看Youtube影片，無廣告、可下載影片、支援背景播放。透過實例儲存播放清單和訂閱列表。|
