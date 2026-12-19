@@ -419,3 +419,4 @@ Android手機的瀏覽器陣營，大致可以分為Chromium系(Blink)與Firefox
 |[xOPS: Cross-Platform CPU Benchmark](https://github.com/maxim-saplin/xOPS-App)|測試CPU運算速度的跑分軟體，支援壓力測試。|
 |[SD Maid 2/SE](https://github.com/d4rken-org/sdmaid-se)|系統垃圾清理軟體，尋找重複檔案。|
 |[Shizuku](https://github.com/RikkaApps/Shizuku)|免電腦免Root，讓APP使用ADB Shell指令。|
+[Mohnish Island](https://github.com/mohnish-ydv/mohnish-island)|Dynamic Island-style live activity pill for Android: music, calls, charging with live watts, timers, navigation, OTP pill and offline QR scanner. No INTERNET permission.|
