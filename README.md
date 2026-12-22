@@ -279,6 +279,7 @@ Android手機的瀏覽器陣營，大致可以分為Chromium系(Blink)與Firefox
 |[Flexify](https://github.com/brandonp2412/Flexify)|追蹤健身進度。|
 |[Minimalist Pomodoro Timer](https://github.com/adrcotfas/Goodtime?tab=readme-ov-file)|蕃茄鐘小工具。|
 |[Fossify Clock](https://f-droid.org/zh_Hant/packages/org.fossify.clock/)|簡易鬧鐘與計時器。|
+|[Terhon Zen](https://github.com/farulev/terhon-zen)|開源離線內觀冥想與正念APP，內建科學聲景合成器與本機AI引導，無廣告免註冊。|
 
 
 ## 理財
