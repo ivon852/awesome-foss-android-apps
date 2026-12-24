@@ -229,6 +229,7 @@ Android手機的瀏覽器陣營，大致可以分為Chromium系(Blink)與Firefox
 |[Tusky](https://f-droid.org/zh_Hant/packages/com.keylesspalace.tusky/)|支援多個實例帳號的Mastodon客戶端。|
 |[Flare](https://f-droid.org/zh_Hant/packages/dev.dimension.flare/)|同時檢視Twitter、Mastodon、Misskey、Bluesky、Nostr、RSS的動態消息，整合在同一個時間軸。|
 |[OctoDroid](https://f-droid.org/zh_Hant/packages/com.gh4a/)|第三方Github客戶端，支援線上管理issues等操作。|
+|[Tentako](https://github.com/ProfessorEngineergit/tentako)|漂亮的GitHub客戶端，可取代官方App，分頁、小工具與主題都能自訂。|
 |[LabCoat](https://f-droid.org/zh_Hant/packages/com.commit451.gitlab/)|Gitlab官方客戶端，查看commits和issues。|
 |[GitNex for Gitea](https://f-droid.org/zh_Hant/packages/org.mian.gitnex/)|Gitea客戶端，支援多樣操作。|
 |[PixEz Flutter](https://github.com/Notsfsssf/pixez-flutter)|跨平台Pixiv客戶端，支援查看動圖和以圖搜圖。|
