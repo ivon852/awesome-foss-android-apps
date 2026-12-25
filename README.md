@@ -419,3 +419,4 @@ Android手機的瀏覽器陣營，大致可以分為Chromium系(Blink)與Firefox
 |[xOPS: Cross-Platform CPU Benchmark](https://github.com/maxim-saplin/xOPS-App)|測試CPU運算速度的跑分軟體，支援壓力測試。|
 |[SD Maid 2/SE](https://github.com/d4rken-org/sdmaid-se)|系統垃圾清理軟體，尋找重複檔案。|
 |[Shizuku](https://github.com/RikkaApps/Shizuku)|免電腦免Root，讓APP使用ADB Shell指令。|
+|[Herald](https://github.com/iwinties/herald)|開源 Android TV / Google TV / Fire TV 通知與攝影機懸浮疊加接收器，支援 Home Assistant、MQTT 與 ntfy，並可透過遙控器回覆與操作。|
