@@ -140,6 +140,7 @@ Android手機的瀏覽器陣營，大致可以分為Chromium系(Blink)與Firefox
 
 |名稱|簡介|
 |---|---|
+| [Annapurna](https://github.com/ShashankS1011/Annapurna) | 100% 離線優先食譜管理與每週飲食計畫應用程式，支援語音烹飪模式。 |
 | [Simplenote](https://github.com/automattic/simplenote-android) | 跨平台Markdown筆記軟體，有網頁版。可以把筆記公開成網頁。 |
 | [Standard Notes](https://f-droid.org/packages/com.standardnotes/) | 跨平台Markdown筆記軟體，有網頁版。伺服器能夠自架。可以把筆記公開到Listed的網址，還能寄送電子報。 |
 |[Joplin](https://github.com/laurent22/joplin)|跨平台筆記軟體，使用Markdown與手寫筆儲存筆記，提供多種雲端同步方案，支援點對點加密筆記。|
