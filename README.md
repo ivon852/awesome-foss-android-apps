@@ -72,6 +72,7 @@ Android手機的瀏覽器陣營，大致可以分為Chromium系(Blink)與Firefox
 |[WireGuard](https://git.zx2c4.com/wireguard-android/about/)|WireGuard協定官方Android版客戶端。|
 |[Clash.Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid)|翻牆APP。|
 |[v2rayNG](https://github.com/2dust/v2rayNG)|翻牆APP。|
+|[Carbon](https://github.com/sinamp00/Carbon)|免費、無廣告的開源 Android VPN 客戶端（AGPL-3.0，Android 7+），提供多種連線方式、自訂伺服器與分應用程式路由。部分功能依賴第三方網路服務，尚未在中國大陸的網路環境實測。|
 |[迷霧通 Geph](https://github.com/geph-official/geph-android)|愛沙尼亞Gephyra OÜ公司販售的VPN服務，使用自有的協定繞過網路審查，主要針對中國翻牆用戶設計，提供低速免費方案。|
 |[Proton VPN](https://f-droid.org/zh_Hant/packages/ch.protonvpn.android/)|Proton公司販售的隱私VPN服務，支援KillSwitch和Port Forwarding，可用自研協定反審查。|
 |[Mullvad VPN](https://f-droid.org/zh_Hant/packages/net.mullvad.mullvadvpn/)|Mullvad公司販售的隱私VPN服務，不論訂閱多久時間，一個週期都是公道價5美元，支援加密貨幣付款。註冊帳號不需要電子郵件，而是一串代碼組成。|
