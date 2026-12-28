@@ -151,6 +151,7 @@ Android手機的瀏覽器陣營，大致可以分為Chromium系(Blink)與Firefox
 | [TriliumDroid](https://github.com/FliegendeWurst/TriliumDroid)  | Trilium客戶端，需要連線到遠端伺服器。跨平台個人知識管理系統。 |
 | [AnyType](https://github.com/anyproto/anytype-kotlin)  | 跨平台知識管理工具，可以建立筆記關聯圖。 |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)  |跨平台知識管理工具，多人協作筆記軟體，支援看板管理。 |
+| [Pin](https://github.com/Sonnik73/Pin) | Android 與 Windows 的開源離線規劃工具，支援重複任務、習慣追蹤和筆記，可匯出 Markdown 檔案供 Obsidian 使用。 |
 |[LibreOffice Viewer](https://f-droid.org/zh_Hant/packages/org.documentfoundation.libreoffice/)|文件基金會官方推出的ODF檢視器，可檢視和編輯.odt、.ods、.odp文件。|
 |[Collabora Office](https://www.collaboraonline.com/collabora-office-android-ios/)|Collabora公司基於LibreOffice開發的手機文件編輯器，支援常見Office檔案格式和PDF檔，可檢視和編輯.odt、.ods、.odp文件。|
 |[OpenDocument Reader](https://f-droid.org/zh_Hant/packages/at.tomtasche.reader/)|Stefl und Taschauer OG.公司維護的APP，可檢視和編輯.odt、.ods、.odp文件。|
