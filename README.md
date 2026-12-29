@@ -94,6 +94,7 @@ Android手機的瀏覽器陣營，大致可以分為Chromium系(Blink)與Firefox
 |[OpenContacts](https://f-droid.org/zh_Hant/packages/opencontacts.open.com.opencontacts/)|開源聯絡人APP。資料庫跟系統內建的分開，因此不會被其他APP讀取到聯絡人資訊。|
 |[Fossify Contacts](https://f-droid.org/zh_Hant/packages/org.fossify.contacts/)|簡易聯絡人管理APP。|
 |[Fossify Messages](https://f-droid.org/zh_Hant/packages/org.fossify.messages/)|簡易簡訊APP。|
+|[Alook](https://alook.ai)|Alook (alook.ai)：Apache-2.0 開源多人 AI 團隊與客戶即時通訊平台（無席位費，可直接在手機遠端協作本機 Claude Code/Codex/OpenCode Agent，亦支援零 Agent 直接群聊；[GitHub](https://github.com/alookai/alook)）。|
 |[QUIK SMS](https://f-droid.org/zh_Hant/packages/dev.octoshrimpy.quik.fdroid/)|簡訊APP，支援文字轉語音，使用第三方提供的電話號碼封鎖名單。|
 |[Thunderbird](https://f-droid.org/zh_Hant/packages/net.thunderbird.android/)|跨平台電郵客戶端。|
 |[K-9 Mail](https://f-droid.org/zh_Hant/packages/com.fsck.k9/)|支援多個帳號的電郵APP。|
