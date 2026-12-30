@@ -118,6 +118,7 @@ Android手機的瀏覽器陣營，大致可以分為Chromium系(Blink)與Firefox
 |[Lawnchair](https://github.com/LawnchairLauncher/lawnchair)|類似Nova Launcher的桌面啟動器，基於Android原生桌面打造，提供多種客製化方案還有自訂圖示包。|
 |[Fossify Launcher](https://f-droid.org/zh_Hant/packages/org.fossify.home/)|簡潔，近似原生Android的啟動器。|
 |[Kvaesitso](https://github.com/MM2-0/Kvaesitso)|以搜尋為導向的啟動器。|
+|[DastLauncher](https://github.com/danielsebesta/DastLauncher)|方便單手操作的列表式啟動器，提供字母索引、離線搜尋及依桌布調整的 Material You 配色，不需要網路權限。|
 |[KISS Launcher](https://f-droid.org/packages/fr.neamar.kiss/)|極簡風格桌面。|
 |[FLauncher](https://gitlab.com/flauncher/flauncher)|Android TV專用的第三方桌面。|
 |[GIF Live Wallpaper](https://f-droid.org/en/packages/net.redwarp.gifwallpaper/)|用GIF圖片當桌面背景。|
